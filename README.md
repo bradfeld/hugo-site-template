@@ -13,7 +13,7 @@ ready-to-clone starting point.
 
 | File | Role |
 |---|---|
-| `package.json` | Pins Hugo in-repo via `hugo-extended@0.169.0` (Renovate watches this; the hugo-common preset holds it below 0.170.0, which ships no macOS extended build) |
+| `package.json` | Pins Hugo in-repo via `hugo-extended@0.172.2` (Renovate watches this and upgrades it) |
 | `vercel.json` | Runs `scripts/vercel-build.sh` |
 | `scripts/vercel-build.sh` | Builds with `node_modules/.bin/hugo` and an env-aware `-b` (correct preview URLs). Add build steps here: Vercel rejects a `buildCommand` over 256 characters |
 | `renovate.json` | Extends the shared `hugo-common` preset → smoke-gated automerge of Hugo bumps |
